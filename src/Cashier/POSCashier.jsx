@@ -37,7 +37,7 @@ const sampleUsers = [
 
 const paymentMethods = [
   { key: 'cash', label: 'Cash' },
-  { key: 'card', label: 'Card' }
+  { key: 'G Cash', label: 'G Cash' }
 ];
 
 const POSCashier = () => {
@@ -651,7 +651,7 @@ useEffect(() => {
                       </div>
                       <div className="flex justify-between">
                         <span>Payment Method:</span>
-                        <span>{selectedPayment === 'cash' ? 'Cash' : 'Credit Card'}</span>
+                        <span>{selectedPayment === 'cash' ? 'Cash' : 'G Cash'}</span>
                       </div>
                       {selectedPayment === 'cash' && (
                         <>

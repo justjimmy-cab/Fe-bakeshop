@@ -9,24 +9,12 @@ import API from '../api';
 const ProductOverview = () => {
     const categories = [
         
-  'Artisan Breads','Bagels',
-  'Baguettes',
-  'Brioche',
-  'Ciabatta',
-  'Croissants',
-  'Flatbreads',
-  'Focaccia',
-  'Gluten-Free Breads',
-  'Multigrain Breads',
-  'Pastries',
-  'Pretzels',
-  'Quick Breads',
-  'Rye Breads',
-  'Sourdough',
-  'Specialty Breads',
-  'Sweet Breads',
-  'Toast Loaves',
-  'Whole Wheat Breads'
+  'Binangkal Dagko',
+  'Binangkal Gagmay',
+  'Cake',
+  'Toasted Bread',
+  'Cookies',
+  'Original',
 ].sort();
 
 
